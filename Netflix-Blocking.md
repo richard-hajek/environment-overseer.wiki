@@ -1,5 +1,3 @@
-##Setup blocking of Netflix, allowing it for 30 minutes a day
-
 Firstly, create a `netflix.json` file in `/etc/overseer/activities` with the following content:
 ````json
 {
