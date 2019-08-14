@@ -1,5 +1,3 @@
-## Extensions
-
 Extensions in Overseer are just scripts that are located in `/etc/overseer/scripts/extensions`
 which are ran each time Overseer ticks (Roughly once a minute)
 
