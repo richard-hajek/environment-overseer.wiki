@@ -3,7 +3,7 @@ Environment Overseer must be installed **alongside** Pihole DNS server to work!
 
 ## Arch Linux Installation
 
-    AUR PACKAGE
+Use [AUR package](https://aur.archlinux.org/packages/environment-overseer-git/)
 
 ## Manual Installation
 
