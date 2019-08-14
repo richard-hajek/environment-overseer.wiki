@@ -57,9 +57,9 @@ TRACKERS_PATH="/etc/overseer/trackers"
 
 WARN_THRESHOLD=300 # 300 sec, 5 minutes
 
-SSH_USER="meowxiik"
-SSH_IP="139.96.30.151"
-SSH_IDENTITY="/home/meowxiik/.ssh/id_rsa"
+SSH_USER="ENTER USER HERE"
+SSH_IP="ENTER IP HERE"
+SSH_IDENTITY="ENTER PATH TO IDENTITY FILE HERE"
 
 # CODE
 set -euo pipefail
