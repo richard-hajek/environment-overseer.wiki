@@ -1,5 +1,3 @@
-##Setup blocking of YouTube, allowing it for 30 minutes a day
-
 Firstly, create a `youtube.json` file in `/etc/overseer/activities` with the following content:
 ````json
 {
