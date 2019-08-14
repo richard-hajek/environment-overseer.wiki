@@ -64,8 +64,9 @@ SSH_IDENTITY="ENTER PATH TO IDENTITY FILE HERE"
 # CODE
 set -euo pipefail
 
-MESSAGES=$"You are running out of time on following activities:\n"
+MESSAGES=`echo "You are running out of time on following activities:\n"`
 SEND=0
+
 for activity in $ENABLED_PATH/*
 do
         [ -e "$activity" ] || continue
@@ -77,7 +78,7 @@ do
         if [[ "$WARN_THRESHOLD" -gt "$TIMELEFT" ]]
         then
                 SEND=1
-                MESSAGES+=$"$activity $TIMELEFT seconds left\n"
+                MESSAGES+=`echo "$activity $TIMELEFT seconds left\n"`
         fi
 done
 
@@ -85,7 +86,7 @@ done
 if [ "$SEND" -eq 1 ]
 then
         printf "$MESSAGES"
-        ssh $SSH_USER@$SSH_IP -i $SSH_IDENTITY "notify-send $MESSAGES"
+        ssh $SSH_USER@$SSH_IP -i $SSH_IDENTITY "notify-send Overseer \"$MESSAGES\""
 fi
 ```
 
