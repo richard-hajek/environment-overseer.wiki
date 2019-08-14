@@ -5,6 +5,8 @@ which are ran each time Overseer ticks (Roughly once a minute)
 
 You can upload Overseer data into InfluxDB with the following script:
 ```shell script
+#!/usr/bin/bash
+
 # Config
 
 ADDRESS='localhost:8086'
